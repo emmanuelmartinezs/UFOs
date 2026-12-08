@@ -21,3 +21,8 @@ node_modules/
 Thumbs.db
 .vscode/
 .idea/
+
+# Python tooling
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
