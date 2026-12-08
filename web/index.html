@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMMETT AI Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">EMMETT <span>AI</span></div>
+    <p class="tagline">Precision Tech-Site Engineering · Georgia</p>
+  </header>
+
+  <main class="chat">
+    <section id="messages" class="messages" aria-live="polite">
+      <article class="message assistant"><p>Hello, I'm the EMMETT AI assistant. Ask me about site preparation, excavation, foundations or scheduling a site survey.</p></article>
+    </section>
+
+    <form id="chat-form" class="composer">
+      <label for="prompt" class="visually-hidden">Your message</label>
+      <textarea id="prompt" rows="2" placeholder="Type your question…" required></textarea>
+      <button type="submit" id="send">Send</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">© <span id="year"></span> EMMETT GA LLC</footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
